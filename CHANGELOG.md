@@ -3,6 +3,12 @@
 All notable changes to netbox-device-type-sync. The versions follow
 [semantic versioning](https://semver.org/).
 
+## 1.0.5 (2026-12-22)
+
+### Changed
+
+- Tested with NetBox 4.7.8; no code changes.
+
 ## 1.0.4 (2026-12-08)
 
 ### Changed

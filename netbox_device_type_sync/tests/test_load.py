@@ -6,7 +6,7 @@ from netbox_device_type_sync import __version__
 
 class VersionTestCase(SimpleTestCase):
     def test_version(self):
-        assert __version__ == '1.0.4'
+        assert __version__ == '1.0.5'
 
 
 class PluginLoadTestCase(SimpleTestCase):

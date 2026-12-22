@@ -147,6 +147,7 @@ has a value and it differs from the device.
 | 4.7.5  | 1.0.2                   |
 | 4.7.6  | 1.0.3                   |
 | 4.7.7  | 1.0.4                   |
+| 4.7.8  | 1.0.5                   |
 
 Every NetBox version in this table has been tested with the plugin; the
 plugin version is the first release tested with it, and later plugin versions
